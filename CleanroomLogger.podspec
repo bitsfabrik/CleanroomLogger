@@ -9,7 +9,7 @@ Pod::Spec.new do |s|
 
   s.homepage         = 'https://github.com/bitsfabrik/CleanroomLogger'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
-  s.author           = { 'messi' => 'philip.messlehner@bitsfabrik.com' }
+  s.author           = { 'messi' => 'philip.messlehner@bitsfabrik.com', , 'Ralf Kralicek' => 'ralf.kralicek@bitsfabrik.com' }
   s.source           = { :git => 'https://github.com/bitsfabrik/CleanroomLogger.git', :tag => s.version.to_s }
 
   s.swift_version               = '4.2'
