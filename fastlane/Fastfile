@@ -1,1 +1,1 @@
-import_from_git(url: 'git@bitbucket.org:bitsfabrik/bitspods.git', path: 'Fastfile')
+import_from_git(url: 'git@ssh.bitbucket.org:bitsfabrik/bitspods.git', path: 'Fastfile')

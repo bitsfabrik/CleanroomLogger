@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'CleanroomLogger'
-  s.version          = '7.0.0'
+  s.version          = '7.0.2'
   s.summary          = 'CleanroomLogger provides an extensible Swift-based logging API that is simple, lightweight and performant.'
   s.description      = <<-DESC
   The API provided by CleanroomLogger is designed to be readily understood by anyone familiar with packages such as CocoaLumberjack and log4j.
@@ -13,10 +13,10 @@ Pod::Spec.new do |s|
   s.source           = { :git => 'https://github.com/bitsfabrik/CleanroomLogger.git', :tag => s.version.to_s }
 
   s.swift_version               = '5.0'
-  s.ios.deployment_target       = '10.0'
-  s.tvos.deployment_target      = '10.0'
-  s.osx.deployment_target       = '10.11'
-  s.watchos.deployment_target   = '3.0'
+  s.ios.deployment_target       = '12.0'
+  s.tvos.deployment_target      = '12.0'
+  s.osx.deployment_target       = '10.13'
+  s.watchos.deployment_target   = '4.0'
 
   s.source_files = 'Sources/**/*.swift'
 end
